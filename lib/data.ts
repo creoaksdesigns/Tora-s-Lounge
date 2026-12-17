@@ -9,7 +9,7 @@ export const SITE = {
   // The lounge's WhatsApp number: digits only, with country code and no + or leading 0
   // (for example "2348012345678"). With a number, the booking details arrive pre-filled in the
   // chat and the guest only taps Send. While it is empty, the form falls back to the chat link below.
-  whatsappNumber: "" as string,
+  whatsappNumber: "2348012345678" as string,
   whatsappLink: "https://wa.me/message/4AL54627UOMMG1",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Noktel+Apartments+903+Awotesu+Street+Jabi+Abuja",
